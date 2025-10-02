@@ -1,0 +1,78 @@
+<!-- ================================
+📚 Lecture 1: Demo of the To-Do App
+====================================
+Intro:
+In this lecture, we’ll preview the final version of our To-Do app. 
+This app allows users to:
+✔ Add new tasks
+✔ Edit existing tasks
+✔ Delete tasks
+✔ Store tasks in local storage so they remain after refresh
+
+In the next lecture, we’ll start coding it step by step, beginning 
+with the HTML structure.
+-->
+
+
+
+
+
+
+
+
+<!-- ================================
+📚 Lecture 2: HTML Structure
+====================================
+now , we’ll create the basic structure of our To-Do app 
+using HTML. We’ll add the container, title, input box, add button, 
+and the list that will display tasks.
+-->
+
+<!DOCTYPE html> <!-- Defines document type as HTML5 -->
+<html lang="en"> <!-- Root element of the page with English language -->
+
+<head>
+    <!-- Sets character encoding for special symbols -->
+    <meta charset="UTF-8">
+    
+    <!-- Ensures compatibility with older versions of Internet Explorer -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- Makes the app responsive across all devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Links to the external CSS file for styling -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Title that appears in the browser tab -->
+    <title>My Stylish To Do List</title>
+</head>
+
+<body>
+    <!-- Main container that holds all app content -->
+    <div class="container">
+        
+        <!-- Section for the app heading and input controls -->
+        <div class="input-container">
+            
+            <!-- Main heading of the app -->
+            <h1>My To Do List</h1>
+            
+            <!-- Grouping input and button side by side -->
+            <div class="input-group">
+                <!-- Input field where user types new task -->
+                <input type="text" placeholder="Add a new to do..." id="inputBox">
+                
+                <!-- Button to add task -->
+                <button id="addBtn">Add</button>
+            </div>
+        </div>
+
+        <!-- Unordered list where todos will be displayed dynamically -->
+        <ul class="todoList" id="todoList"></ul>
+    </div>
+
+    <!-- Linking external JavaScript file for app functionality -->
+    <script src="script.js"></script>
+</body>
+</html>
